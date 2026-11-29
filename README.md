@@ -9,8 +9,7 @@
 
 <p align="center">
   <a href="https://noemimedeiros.github.io/portfolio/">portfólio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/noemi-medeiros">linkedin</a> &nbsp;·&nbsp;
-  <a href="mailto:">e-mail</a>
+  <a href="https://www.linkedin.com/in/noemi-medeiros">linkedin</a>
 </p>
 
 <br>
