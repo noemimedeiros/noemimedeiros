@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <sub>desenvolvedora full-stack &nbsp;·&nbsp; foco em front-end &nbsp;·&nbsp; brasil</sub>
+  <sub>desenvolvedora full-stack &nbsp;·&nbsp; brasil</sub>
 </p>
 
 <p align="center">
