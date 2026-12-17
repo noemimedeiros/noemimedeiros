@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://noemimedeiros.github.io/portfolio/">portfólio</a> &nbsp;·&nbsp;
+  <a href="https://noemimedeiros.github.io/">portfólio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/noemi-medeiros">linkedin</a>
 </p>
 
